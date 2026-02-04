@@ -14,7 +14,6 @@ public void set(String NewName)
 	this.Name=NewName;
 }
 
-
 public static void main(String[] args)
 {
 	EncapsulationExample EE=new EncapsulationExample();
